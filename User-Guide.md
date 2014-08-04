@@ -15,3 +15,11 @@ The gitbucket process under init.d.
 ```
 service gitbucket {start|stop|restart}
 ```
+
+### How to Upgrade?
+
+1. stop service `service gitbucket stop`.
+2. get new version warfile from `https://github.com/takezoe/gitbucket/releases`.
+3. move `gitbucket.war` to `/opt/gitbucket/jetty/webapps/ROOT/`
+4. extract warfile `jar xvf gitbucket.war`.
+5. start service `service gitbucket start`.
