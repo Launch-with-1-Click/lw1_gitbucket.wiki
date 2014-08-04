@@ -18,6 +18,8 @@ service gitbucket {start|stop|restart}
 
 ### How to Upgrade?
 
+※Pending
+
 1. stop service `service gitbucket stop`.
 2. get new version warfile from [https://github.com/takezoe/gitbucket/releases](https://github.com/takezoe/gitbucket/releases).
 3. move `gitbucket.war` to `/opt/gitbucket/jetty/webapps/ROOT/`
