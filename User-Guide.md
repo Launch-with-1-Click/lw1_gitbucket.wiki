@@ -19,7 +19,7 @@ service gitbucket {start|stop|restart}
 ### How to Upgrade?
 
 1. stop service `service gitbucket stop`.
-2. get new version warfile from `https://github.com/takezoe/gitbucket/releases`.
+2. get new version warfile from [https://github.com/takezoe/gitbucket/releases](https://github.com/takezoe/gitbucket/releases).
 3. move `gitbucket.war` to `/opt/gitbucket/jetty/webapps/ROOT/`
 4. extract warfile `sudo jetty jar xvf gitbucket.war` (file owner should be jetty).
 5. remove warfile `rm gitbucket.war`.
