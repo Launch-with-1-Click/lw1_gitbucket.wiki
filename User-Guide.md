@@ -20,6 +20,7 @@ service gitbucket {start|stop|restart}
 
 ※Pending
 
+<del>
 1. stop service `service gitbucket stop`.
 2. Backup old version. `mv /opt/gitbucket/jetty/webapps/ROOT{,.2.x_backup}`
 3. Create new ROOT `install -o jetty -g jetty -d /opt/gitbucket/jetty/webapps/ROOT`
@@ -28,3 +29,4 @@ service gitbucket {start|stop|restart}
 6. extract warfile `sudo -u jetty jar xvf gitbucket.war` (file owner should be jetty).
 7. remove warfile `rm gitbucket.war`.
 8. start service `service gitbucket start`.
+</del>
