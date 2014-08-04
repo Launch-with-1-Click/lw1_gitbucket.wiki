@@ -21,5 +21,6 @@ service gitbucket {start|stop|restart}
 1. stop service `service gitbucket stop`.
 2. get new version warfile from `https://github.com/takezoe/gitbucket/releases`.
 3. move `gitbucket.war` to `/opt/gitbucket/jetty/webapps/ROOT/`
-4. extract warfile `jar xvf gitbucket.war`.
-5. start service `service gitbucket start`.
+4. extract warfile `sudo jetty jar xvf gitbucket.war` (file owner should be jetty).
+5. remove warfile `rm gitbucket.war`.
+6. start service `service gitbucket start`.
