@@ -1,6 +1,6 @@
-
 ## Oct. 31. 2014
 
+- Upgrade base AMI to 2014.09.1
 - Upgrade OS packages.
 
 ## Oct. 09. 2014
