@@ -1,3 +1,8 @@
+
+## Oct. 31. 2014
+
+- Upgrade OS packages.
+
 ## Oct. 09. 2014
 
 - GitBucket 2.4.1 [https://github.com/takezoe/gitbucket/releases](https://github.com/takezoe/gitbucket/releases)
