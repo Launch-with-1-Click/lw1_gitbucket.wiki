@@ -1,3 +1,10 @@
+## Dec. 04. 2014
+
+- GitBucket 2.6 [https://github.com/takezoe/gitbucket/releases](https://github.com/takezoe/gitbucket/releases)
+- Disable SSLv2 and SSLv3, only TLS by default.
+- Upgrade OS packages.
+- Enable SPDY
+
 ## Oct. 31. 2014
 
 - Upgrade base AMI to 2014.09.1
