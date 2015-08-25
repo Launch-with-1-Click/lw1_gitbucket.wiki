@@ -1,4 +1,4 @@
-## Aug. xx. 2015
+## Aug. 25. 2015
 
 - GitBucket 3.5 [https://github.com/takezoe/gitbucket/releases](https://github.com/takezoe/gitbucket/releases)
 - Upgrade OS packages.
