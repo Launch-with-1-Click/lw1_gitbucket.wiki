@@ -1,3 +1,10 @@
+## Aug. xx. 2015
+
+- GitBucket 3.5 [https://github.com/takezoe/gitbucket/releases](https://github.com/takezoe/gitbucket/releases)
+- Upgrade OS packages.
+- openjdk 1.8.0
+- Update Jetty to 9.3.2.v20150730
+
 ## Dec. 04. 2014
 
 - GitBucket 2.6 [https://github.com/takezoe/gitbucket/releases](https://github.com/takezoe/gitbucket/releases)
