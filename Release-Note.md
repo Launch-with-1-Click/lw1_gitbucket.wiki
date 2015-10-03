@@ -1,3 +1,9 @@
+## Oct. 3. 2015
+
+- GitBucket 3.7 [https://github.com/takezoe/gitbucket/releases](https://github.com/takezoe/gitbucket/releases)
+- Upgrade base AMI to 2015.09.1
+- Update Jetty to 9.3.3
+
 ## Aug. 25. 2015
 
 - GitBucket 3.5 [https://github.com/takezoe/gitbucket/releases](https://github.com/takezoe/gitbucket/releases)
