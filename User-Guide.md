@@ -2,11 +2,25 @@
 
 Official User Guide is here [https://github.com/takezoe/gitbucket/wiki](https://github.com/takezoe/gitbucket/wiki).
 
-### How to Login?
+## Setup Instruction (version 3.11 or later)
+
+First, visit by browser.
+
+- https://${public_hostname}
+
+Please fill box with your instnace_id and push `Next Step` to unlock.
+
+![](./_images/Installation.jpg)
+
+After unlock, you can continue setup with wizard.
+
+
+### What are Default Username and Password?
 
 https://${public_hostname}
 
-- Default Login: root / ${YOUR_INSTANCE_ID}
+- Default Login: root / root (version 3.11 or later)
+- Default Login: root / ${YOUR_INSTANCE_ID} (before version 3.11)
 
 ### How to manage service?
 
@@ -19,12 +33,17 @@ service gitbucket {start|stop|restart}
 ### How to Upgrade?
 
 1. stop service `service gitbucket stop`.
+1. Overwrite /opt/gitbucket/jetty/webapps/root.war
+8. start service `service gitbucket start`.
+
+
+### before version 3.11 to latest
+
+1. stop service `service gitbucket stop`.
 2. Backup old version. `mv /opt/gitbucket/jetty/webapps/ROOT /tmp/ROOT.gitbucket2.x`. (Don't leave backup under webapps!!)
-3. Create new ROOT `install -o jetty -g jetty -d /opt/gitbucket/jetty/webapps/ROOT`
+3. Remove directory `rm -rf /opt/gitbucket/jetty/webapps/ROOT`
 4. get new version warfile from [https://github.com/takezoe/gitbucket/releases](https://github.com/takezoe/gitbucket/releases).
-5. move `gitbucket.war` to `/opt/gitbucket/jetty/webapps/ROOT/`
-6. extract warfile `sudo -u jetty jar xvf gitbucket.war` (file owner should be jetty).
-7. remove warfile `rm gitbucket.war`.
+5. move `gitbucket.war` to `/opt/gitbucket/jetty/webapps/root.war`
 8. start service `service gitbucket start`.
 
 ### update jdk from 1.7 to 1.8

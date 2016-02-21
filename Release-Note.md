@@ -1,3 +1,12 @@
+## Feb. 21. 2017
+
+- GitBucket 3.11 [https://github.com/takezoe/gitbucket/releases](https://github.com/takezoe/gitbucket/releases)
+- Upgrade base AMI to 2015.09.2
+- Update Jetty to 9.3.7
+- Update Nginx to 1.9.11 and support HTTP/2
+- Change Directory Structure.
+- Add Registration Process by instance_id.
+
 ## Oct. 3. 2015
 
 - GitBucket 3.7 [https://github.com/takezoe/gitbucket/releases](https://github.com/takezoe/gitbucket/releases)
